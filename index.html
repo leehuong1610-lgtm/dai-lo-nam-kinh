@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đại lộ Nam Kinh</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="carousel-container">
+        
+        <input type="radio" name="carousel-slide" id="slide-1" checked>
+        <input type="radio" name="carousel-slide" id="slide-2">
+        <input type="radio" name="carousel-slide" id="slide-3">
+        <input type="radio" name="carousel-slide" id="slide-4">
+
+        <div class="carousel-cube">
+            
+            <div class="slide slide-1">
+                <div class="slide-content">
+                    <h2>Xuân Khởi</h2>
+                    <p>"Xuân phong đắc ý, ái tình sơ."</p>
+                </div>
+            </div>
+            
+            <div class="slide slide-2">
+                <div class="slide-content">
+                    <h2>Hạ Nồng</h2>
+                    <p>"Nhật quang rực rỡ, tình trường cửu."</p>
+                </div>
+            </div>
+            
+            <div class="slide slide-3">
+                <div class="slide-content">
+                    <h2>Thu Vận</h2>
+                    <p>"Hoàng diệp lạc địa, ái tình thiên thu."</p>
+                </div>
+            </div>
+            
+            <div class="slide slide-4">
+                <div class="slide-content">
+                    <h2>Đông Tàng</h2>
+                    <p>"Tuyết lạc vô thanh, tâm tự hỏa."</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="carousel-nav">
+            <label for="slide-4" class="nav-prev prev-1"></label>
+            <label for="slide-1" class="nav-prev prev-2"></label>
+            <label for="slide-2" class="nav-prev prev-3"></label>
+            <label for="slide-3" class="nav-prev prev-4"></label>
+
+            <label for="slide-2" class="nav-next next-1"></label>
+            <label for="slide-3" class="nav-next next-2"></label>
+            <label for="slide-4" class="nav-next next-3"></label>
+            <label for="slide-1" class="nav-next next-4"></label>
+        </div>
+
+        <div class="carousel-dots">
+            <label for="slide-1" class="carousel-dot dot-1"></label>
+            <label for="slide-2" class="carousel-dot dot-2"></label>
+            <label for="slide-3" class="carousel-dot dot-3"></label>
+            <label for="slide-4" class="carousel-dot dot-4"></label>
+        </div>
+    </div>
+
+</body>
+</html>
